@@ -112,7 +112,7 @@ $ java Demo2
 2
 ```
 
-`Demo2.java` compiles cleanly and prints `2`. Inside `Runnable.run()`, `n` refers to the local variable `2` within that method's body, while `outer`'s parameter `n` remains untouched in `outer`.
+`Demo2.java` compiles cleanly and prints `2`. Inside `Runnable.run()`, `n` refers to the local variable declared in that method's body (its value is `2`), while `outer`'s parameter `n` remains untouched in `outer`.
 
 ## Rule 2: A Local Variable's Name Cannot Be Reused Within Its Scope
 
@@ -247,7 +247,7 @@ Each example in this article was compiled and executed on this environment (`jav
 
 ## What Comes Next
 
-Part 1 covered the four rules that restrict reusing a name within its scope and how a nested or anonymous class acts as a shield. Part 2 covers fields, separate scopes, and lambdas.
+Part 1 covered the four rules that restrict reusing a name within its scope and how a nested or anonymous class acts as a shield. Part 2 covers fields, separate scopes, lambdas, pattern variables, and imports: [Same Name, Different Scope: How Java Decides Which Declaration Wins](https://favourdevlabs.dev/treatises/java-shadowing-part-2/).
 
 ## Sources
 
