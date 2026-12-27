@@ -1,0 +1,32 @@
+{
+  "name": "case2",
+  "label": "CASE FILE II · SCOPE",
+  "count": "II / III",
+  "title": "Which statements are true?",
+  "hint": "SELECT ALL THAT APPLY",
+  "foot": "ANSWER IN THE COMMENTS",
+  "code": [
+    "import java.util.function.IntUnaryOperator;",
+    "class Case2 {",
+    "    static int x = 100;",
+    "    void run(Object o, int p) {",
+    "        for (int i = 0; i < 2; i++) { }",
+    "        for (int i = 0; i < 2; i++) { }",
+    "        IntUnaryOperator f = x -> x + 1;",
+    "        Runnable r = () -> { int p = 2; };",
+    "        if (o instanceof String s) { }",
+    "        if (o instanceof Integer s) { }",
+    "        int t = 0;",
+    "        if (o instanceof String t) { }",
+    "    }",
+    "}"
+  ],
+  "options": [
+    "The second `for` loop is rejected",
+    "`x -> x + 1` is rejected",
+    "`int p = 2;` is rejected",
+    "The second pattern variable `s` is rejected",
+    "`String t` is rejected",
+    "`javac` reports exactly two errors"
+  ]
+}

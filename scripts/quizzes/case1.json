@@ -1,0 +1,32 @@
+{
+  "name": "case1",
+  "label": "CASE FILE I · SHADOWING",
+  "count": "I / III",
+  "title": "Which statements are true?",
+  "hint": "SELECT ALL THAT APPLY",
+  "foot": "ANSWER IN THE COMMENTS",
+  "code": [
+    "class Case1 {",
+    "    void run(int n) {",
+    "        int x = 1;",
+    "        try {",
+    "            x = 2;",
+    "        } catch (Exception e) {",
+    "            int e = 3;",
+    "        }",
+    "        new Object() {",
+    "            void m() { int n = 4; }",
+    "        };",
+    "        int x = 5;",
+    "    }",
+    "}"
+  ],
+  "options": [
+    "`int e = 3;` is rejected",
+    "`int n = 4;` is rejected",
+    "`int x = 5;` is rejected",
+    "`javac` reports exactly one error",
+    "`javac` reports exactly two errors",
+    "Removing `int e = 3;` alone makes it compile"
+  ]
+}

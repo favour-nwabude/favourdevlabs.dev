@@ -1,0 +1,31 @@
+{
+  "name": "case3",
+  "label": "CASE FILE III · THREE SUSPECTS",
+  "count": "III / III",
+  "title": "Which statements are true?",
+  "hint": "SELECT ALL THAT APPLY",
+  "foot": "ANSWER IN THE COMMENTS",
+  "code": [
+    "class Parent { String name = \"parent\"; }",
+    "class Case3 extends Parent {",
+    "    String name = \"child\";",
+    "    public static void main(String[] a) {",
+    "        Parent p = new Case3();",
+    "        int Math = 1;",
+    "        String name = \"local\";",
+    "        int m = java.lang.Math.max(Math, 2);",
+    "        System.out.println(p.name);",
+    "        System.out.println(name);",
+    "        System.out.println(m);",
+    "    }",
+    "}"
+  ],
+  "options": [
+    "`p.name` prints `child`",
+    "`Case3.name` shadows `Parent.name`",
+    "The local `name` shadows the field `name`",
+    "`Math.max(Math, 2)` would be rejected",
+    "The call `java.lang.Math.max` is rejected",
+    "The last line printed is `2`"
+  ]
+}
